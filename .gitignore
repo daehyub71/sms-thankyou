@@ -1,0 +1,33 @@
+# Credentials & secrets
+credentials/
+.env
+token.json
+
+# Personal data
+docs/감사문자_내용.md
+docs/*.xlsx
+
+# Data files (user-specific)
+data/input/*.xlsx
+data/output/*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
